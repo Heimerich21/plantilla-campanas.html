@@ -1,154 +1,260 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="utf-8">
-    <meta name="x-apple-disable-message-reformatting">
-    <meta name="format-detection" content="telephone=no,address=no,email=no,date=no,url=no">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ASUNTO}}</title>
-  </head>
-  <body style="margin:0; padding:0; background:#ffffff; -ms-text-size-adjust:100%; -webkit-text-size-adjust:100%;">
-    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"
-           style="border-spacing:0; mso-table-lspace:0pt; mso-table-rspace:0pt; background:#ffffff;">
-      <tr>
-        <td align="center">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estrategia de Mensajes - SURA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Chosen Palette: SURA Serenity -->
+    <!-- Application Structure Plan: He diseñado una aplicación de una sola página con desplazamiento vertical, organizada en secciones temáticas. Comienza con el concepto central (Hero), seguido de los mensajes clave (Promesas), un ecosistema interactivo para explorar los canales de comunicación, y concluye con los principios unificadores. Esta estructura transforma la presentación lineal en una narrativa interactiva, permitiendo al usuario explorar la estrategia desde el "porqué" (concepto) hasta el "cómo" (canales) de una manera más atractiva y memorable que una simple secuencia de diapositivas. La interacción clave es el selector de canales, que profundiza en la estrategia digital y física a demanda del usuario. -->
+    <!-- Visualization & Content Choices: La información del reporte es cualitativa. He usado tarjetas de contenido, tipografía e iconografía para informar. El elemento central es un diagrama interactivo construido con HTML/Tailwind para organizar la estrategia de canales. El objetivo es mostrar la relación entre el cliente y los canales. La interacción (clic en botones) actualiza dinámicamente un panel de detalles (usando Vanilla JS), lo que permite una exploración enfocada sin abrumar al usuario. Esta elección es más efectiva que las diapositivas estáticas, ya que fomenta la participación activa. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8F7F4;
+            color: #1e293b;
+        }
+        .sura-primary {
+            color: #0033A0;
+        }
+        .sura-secondary {
+            color: #00AEC7;
+        }
+        .bg-sura-primary {
+            background-color: #0033A0;
+        }
+        .bg-sura-secondary {
+            background-color: #00AEC7;
+        }
+        .border-sura-primary {
+            border-color: #0033A0;
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .card-hover {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="antialiased">
 
-          <!-- CONTENEDOR PRINCIPAL -->
-          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"
-                 style="max-width:680px; width:100%; border-spacing:0; table-layout:fixed;">
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl font-bold sura-primary">SURA</span>
+                <span class="text-xl font-light text-slate-600">| Estrategia de Mensajes</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#concepto" class="text-slate-600 hover:sura-primary transition">Concepto</a>
+                <a href="#promesas" class="text-slate-600 hover:sura-primary transition">Promesas</a>
+                <a href="#ecosistema" class="text-slate-600 hover:sura-primary transition">Ecosistema</a>
+                <a href="#principios" class="text-slate-600 hover:sura-primary transition">Principios</a>
+            </div>
+        </nav>
+    </header>
 
-            <!-- ENCABEZADO -->
-            <tr>
-              <td align="center">
-                <img src="https://i.imgur.com/gYW8Kgi.gif" alt="Encabezado" width="680"
-                     style="display:block; width:100%; max-width:680px; border:0; outline:none; text-decoration:none;">
-              </td>
-            </tr>
+    <main>
+        <section id="concepto" class="min-h-[60vh] flex items-center bg-white">
+            <div class="container mx-auto px-6 text-center py-20">
+                <h1 class="text-4xl md:text-6xl font-bold sura-primary mb-4">Entendemos lo que te mueve.</h1>
+                <p class="max-w-3xl mx-auto text-lg md:text-xl text-slate-600">
+                    Esta idea es el motor de toda nuestra comunicación. No hablamos de pólizas; hablamos de tus sueños, tus metas y lo que te impulsa cada día. Es el corazón de nuestro mensaje, la promesa que guía cada interacción.
+                </p>
+            </div>
+        </section>
 
-            <!-- PARA / FECHA / CUERPO -->
-            <tr>
-              <td align="center">
-                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"
-                       style="border:1px solid #e2e6ea; border-top:none; border-radius:0 0 6px 6px; background:#ffffff;">
-                  <tr>
-                    <td style="background:#f1f3f5;">
-                      <table role="presentation" width="100%">
-                        <tr><td style="font-size:0; line-height:0;" height="8">&nbsp;</td></tr>
-                        <tr>
-                          <td style="padding:0 16px; font-family:Arial, sans-serif; font-size:13px; color:#141c1f;">
-                            <strong>Para:</strong> {{PARA}}
-                          </td>
-                        </tr>
-                        <tr>
-                          <td style="padding:0 16px 8px 16px; font-family:Arial, sans-serif; font-size:13px; color:#141c1f;">
-                            <strong>Fecha:</strong> {{FECHA}}
-                          </td>
-                        </tr>
-                      </table>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <table role="presentation" width="100%">
-                        <tr><td style="font-size:0; line-height:0;" height="12">&nbsp;</td></tr>
-                        <tr>
-                          <td style="padding:0 16px; font-family:Arial, sans-serif; font-size:14px; line-height:22px; color:#141c1f;">
-                            {{CUERPO_HTML}}
-                          </td>
-                        </tr>
-                        <tr><td style="font-size:0; line-height:0;" height="12">&nbsp;</td></tr>
-                      </table>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <table role="presentation" width="100%">
-                        <tr>
-                          <td style="padding:0 16px; font-family:Arial, sans-serif; font-size:14px; color:#141c1f;">Atentamente,</td>
-                        </tr>
-                        <tr>
-                          <td style="padding:0 16px; font-family:Arial, sans-serif; font-size:14px; color:#141c1f;"><strong>Luis Puerto</strong></td>
-                        </tr>
-                        <tr>
-                          <td style="padding:0 16px 16px 16px; font-family:Arial, sans-serif; font-size:14px; color:#141c1f;">Director de Transformación Digital</td>
-                        </tr>
-                      </table>
-                    </td>
-                  </tr>
-                </table>
-              </td>
-            </tr>
+        <section id="promesas" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-800">Nuestras Promesas en Palabras</h2>
+                    <p class="mt-4 text-lg text-slate-600">Estos son los mensajes que reflejan nuestro compromiso. Cada uno es una promesa de tranquilidad, respaldo y acompañamiento, diseñados para resonar con las necesidades y aspiraciones de nuestros clientes.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-center card-hover fade-in">
+                        <div class="text-5xl mb-4 sura-secondary">➔</div>
+                        <h3 class="text-2xl font-semibold sura-primary mb-2">Acompañamiento Constante</h3>
+                        <p class="text-slate-600 text-lg">"SURA te acompaña en cada etapa de tu vida."</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-center card-hover fade-in">
+                        <div class="text-5xl mb-4 sura-secondary">❤</div>
+                        <h3 class="text-2xl font-semibold sura-primary mb-2">Protección Esencial</h3>
+                        <p class="text-slate-600 text-lg">"Protegemos lo que más quieres."</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-center card-hover fade-in">
+                        <div class="text-5xl mb-4 sura-secondary">😌</div>
+                        <h3 class="text-2xl font-semibold sura-primary mb-2">Bienestar y Tranquilidad</h3>
+                        <p class="text-slate-600 text-lg">"Estamos aquí para que vivas tranquilo."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-            <!-- BLOQUE CONTACTENOS: IMAGEN -->
-            <tr>
-              <td align="center" style="padding:12px 0 0 0;">
-                <table role="presentation" width="100%" align="center" style="max-width:680px; margin:0 auto;">
-                  <tr>
-                    <td align="center">
-                      <img src="https://i.imgur.com/qIJp81y.gif" alt="Contáctenos" width="680"
-                           style="display:block; width:100%; max-width:680px; border:0; outline:none; text-decoration:none;">
-                    </td>
-                  </tr>
-                </table>
-              </td>
-            </tr>
+        <section id="ecosistema" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-800">Nuestro Ecosistema de Comunicación</h2>
+                    <p class="mt-4 text-lg text-slate-600 max-w-4xl mx-auto">Nuestra estrategia se despliega a través de dos mundos complementarios: el digital y el físico. El objetivo es crear una experiencia coherente y omnicanal. A continuación, puedes explorar cómo adaptamos nuestro mensaje a cada entorno para estar siempre cerca de ti.</p>
+                </div>
+                <div class="flex flex-col lg:flex-row items-center justify-center gap-8">
+                    <div class="w-full lg:w-1/2 flex flex-col items-center">
+                        <div class="text-center p-6 border-2 border-dashed border-slate-300 rounded-lg mb-4">
+                            <div class="text-2xl font-bold sura-primary">CLIENTE</div>
+                            <div class="text-sm text-slate-500">En el centro de todo</div>
+                        </div>
+                        <div class="w-px h-8 bg-slate-300"></div>
+                        <div class="flex w-full justify-around">
+                             <div class="w-8 h-px bg-slate-300"></div>
+                             <div class="w-8 h-px bg-slate-300"></div>
+                        </div>
+                        <div class="flex w-full justify-around">
+                             <div class="w-px h-8 bg-slate-300"></div>
+                             <div class="w-px h-8 bg-slate-300"></div>
+                        </div>
+                        <div class="w-full flex justify-around text-center">
+                            <button id="digital-btn" class="channel-btn flex-1 mx-2 bg-sura-primary text-white py-3 px-6 rounded-lg shadow-md hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-sura-primary transition transform hover:scale-105">
+                                <span class="text-2xl">💻</span>
+                                <span class="block font-semibold">Canal Digital</span>
+                            </button>
+                            <button id="physical-btn" class="channel-btn flex-1 mx-2 bg-sura-secondary text-white py-3 px-6 rounded-lg shadow-md hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-sura-secondary transition transform hover:scale-105">
+                                <span class="text-2xl">🏢</span>
+                                <span class="block font-semibold">Canal Físico</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-1/2 mt-8 lg:mt-0">
+                        <div id="channel-details" class="bg-slate-50 p-8 rounded-lg shadow-inner min-h-[300px] transition-all duration-500">
+                            <h3 class="text-2xl font-bold text-slate-700 mb-4">Detalles del Canal</h3>
+                            <p class="text-slate-500">Selecciona un canal (Digital o Físico) para ver cómo implementamos nuestra estrategia de comunicación en cada uno.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-            <!-- FOOTER OSCURO -->
-            <tr>
-              <td align="center" style="padding:12px 0 0 0;">
-                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" align="center"
-                       style="width:100%; max-width:680px; margin:0 auto; background:#222222; border-radius:6px; color:#e8e8e8;">
-                  <tr><td style="font-size:0; line-height:0;" height="14">&nbsp;</td></tr>
-                  <tr>
-                    <td align="center" style="font-family:Arial, sans-serif; font-size:12px; color:#e8e8e8; font-weight:bold;">
-                      MÁS INFORMACIÓN
-                    </td>
-                  </tr>
-                  <tr>
-                    <td align="center" style="font-family:Arial, sans-serif; font-size:12px;">
-                      <a href="https://www.uexternado.edu.co" style="color:#9bd1b4; text-decoration:none;">www.uexternado.edu.co</a>
-                    </td>
-                  </tr>
-                  <tr><td style="font-size:0; line-height:0;" height="8">&nbsp;</td></tr>
-                  <tr>
-                    <td align="center" style="font-family:Arial, sans-serif; font-size:12px; color:#e8e8e8;">
-                      Síganos en Facebook · X · YouTube · Instagram · LinkedIn
-                    </td>
-                  </tr>
-                  <tr><td style="font-size:0; line-height:0;" height="10">&nbsp;</td></tr>
-                  <tr>
-                    <td align="center" style="padding:0 16px 16px 16px; font-family:Arial, sans-serif; font-size:11px; color:#bbbbbb; line-height:1.6;">
-                      <strong>VIGILADA MINEDUCACIÓN</strong><br>
-                      Personería Jurídica: Resolución 92 de marzo 9 de 1926, expedida por el Ministerio de Gobierno.<br><br>
-                      Este correo electrónico ha sido emitido desde un correo institucional de la Universidad Externado de Colombia,
-                      por ello tenga en cuenta: Si dentro del contenido o anexos de esta comunicación se hace la recolección, traslado
-                      o uso de datos personales, los mismos deben ser tratados conforme a la 
-                      <a href="https://www.uexternado.edu.co/politicasdeprivacidad/" style="color:#9bd1b4; text-decoration:underline;">
-                      Política de Tratamiento de datos personales</a> de la Universidad. Cualquier uso que no se circunscriba a las
-                      finalidades descritas en las políticas, o se realice sin el consentimiento previo de los titulares de la información
-                      está sujeto a las sanciones previstas para dicha infracción en la normatividad colombiana.<br><br>
-                      Si considera que Usted no es destinatario de esta información, le pedimos notifique de manera inmediata al remitente
-                      y proceda a eliminar este mensaje de datos con sus anexos. La divulgación, distribución, copia o uso no autorizado
-                      podrá ser considerado como ilegal.<br><br>
-                      La responsabilidad por los comentarios u opiniones contenidas en el correo o sus anexos es exclusiva de su remitente
-                      y no compromete o representa, necesariamente, a la Universidad Externado de Colombia.
-                    </td>
-                  </tr>
-                  <tr><td style="font-size:0; line-height:0;" height="12">&nbsp;</td></tr>
-                </table>
-              </td>
-            </tr>
+        <section id="principios" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-800">Principios de una Sola Voz</h2>
+                    <p class="mt-4 text-lg text-slate-600">Nuestra comunicación, sin importar el canal, se rige por tres principios fundamentales que garantizan un mensaje unificado y centrado en las personas. Estos son los pilares que construyen la confianza y la lealtad con nuestros clientes.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="fade-in">
+                        <div class="bg-white p-8 rounded-lg shadow-lg h-full">
+                            <div class="bg-sura-primary text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6 text-3xl font-bold">1</div>
+                            <h3 class="text-2xl font-semibold sura-primary mb-2">Coherencia</h3>
+                            <p class="text-slate-600">Mismo mensaje, diferente formato. Aseguramos que la esencia de SURA se perciba de manera consistente en cada punto de contacto.</p>
+                        </div>
+                    </div>
+                    <div class="fade-in">
+                        <div class="bg-white p-8 rounded-lg shadow-lg h-full">
+                            <div class="bg-sura-primary text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6 text-3xl font-bold">2</div>
+                            <h3 class="text-2xl font-semibold sura-primary mb-2">Beneficios</h3>
+                            <p class="text-slate-600">Siempre enfocados en ti. Nuestra comunicación resalta cómo nuestras soluciones aportan valor y tranquilidad a tu vida.</p>
+                        </div>
+                    </div>
+                    <div class="fade-in">
+                        <div class="bg-white p-8 rounded-lg shadow-lg h-full">
+                            <div class="bg-sura-primary text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6 text-3xl font-bold">3</div>
+                            <h3 class="text-2xl font-semibold sura-primary mb-2">Conexión Emocional</h3>
+                            <p class="text-slate-600">Hablamos tu mismo idioma. Buscamos crear un vínculo genuino, basado en la empatía y el entendimiento de lo que realmente importa.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-            <!-- PIXEL -->
-            <tr>
-              <td align="center" style="padding-top:4px;">
-                <img src="{{PIXEL_URL}}" width="1" height="1" style="display:block; border:0;" alt="">
-              </td>
-            </tr>
+    </main>
 
-          </table>
-        </td>
-      </tr>
-    </table>
-  </body>
+    <footer class="bg-slate-800 text-white">
+        <div class="container mx-auto px-6 py-8 text-center">
+            <p class="text-2xl font-bold">SURA</p>
+            <p class="text-slate-400 mt-2">Aseguramos tu bienestar, impulsamos tus sueños.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const channelDetailsContainer = document.getElementById('channel-details');
+            const digitalBtn = document.getElementById('digital-btn');
+            const physicalBtn = document.getElementById('physical-btn');
+
+            const channelContent = {
+                digital: {
+                    title: 'Estrategia en Canales Digitales',
+                    points: [
+                        { icon: '💡', title: 'Contenido Educativo', description: 'Ofrecemos tips de finanzas, guías de bienestar y consejos para tu hogar y tu familia.' },
+                        { icon: '🛠️', title: 'Contenido Útil', description: 'Creamos tutoriales sobre cómo usar nuestros servicios y aprovechar al máximo tus seguros.' },
+                        { icon: '💬', title: 'Contenido Humano', description: 'Contamos historias de clientes reales que muestran nuestro respaldo en momentos importantes.' }
+                    ]
+                },
+                physical: {
+                    title: 'Estrategia en Canales Físicos',
+                    points: [
+                        { icon: '🏙️', title: 'Publicidad Tradicional', description: 'Mensajes claros y directos en vallas y medios masivos que generan confianza y recordación.' },
+                        { icon: '🤝', title: 'Señalización en Oficinas', description: 'Espacios que reflejan nuestra cercanía, calidez y profesionalismo a través de un ambiente acogedor.' },
+                        { icon: '📄', title: 'Material de Eventos', description: 'Información tangible y personal para cuando más la necesitas, con folletos y asesores presenciales.' }
+                    ]
+                }
+            };
+
+            function updateChannelDetails(channel) {
+                const content = channelContent[channel];
+                if (!content) return;
+
+                let pointsHtml = content.points.map(point => `
+                    <li class="flex items-start space-x-4">
+                        <span class="text-2xl">${point.icon}</span>
+                        <div>
+                            <h4 class="font-semibold text-slate-700">${point.title}</h4>
+                            <p class="text-slate-500">${point.description}</p>
+                        </div>
+                    </li>
+                `).join('');
+
+                channelDetailsContainer.innerHTML = `
+                    <h3 class="text-2xl font-bold sura-${channel === 'digital' ? 'primary' : 'secondary'} mb-4">${content.title}</h3>
+                    <ul class="space-y-4">${pointsHtml}</ul>
+                `;
+                
+                digitalBtn.classList.toggle('ring-4', channel === 'digital');
+                digitalBtn.classList.toggle('ring-sura-primary', channel === 'digital');
+                physicalBtn.classList.toggle('ring-4', channel === 'physical');
+                physicalBtn.classList.toggle('ring-sura-secondary', channel === 'physical');
+            }
+
+            digitalBtn.addEventListener('click', () => updateChannelDetails('digital'));
+            physicalBtn.addEventListener('click', () => updateChannelDetails('physical'));
+            
+            const fadeInElements = document.querySelectorAll('.fade-in');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            fadeInElements.forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
 </html>
